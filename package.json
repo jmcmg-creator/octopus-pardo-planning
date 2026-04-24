@@ -1,0 +1,33 @@
+{
+  "name": "hub-jmcmg",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hub personnel : agrégation de tous les repos GitHub et sessions Claude (cowork web + CLI local) dans Supabase + dashboard Next.js.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "sync:github": "tsx scripts/sync-github.ts",
+    "sync:local": "tsx scripts/sync-local-claude.ts",
+    "sync:all": "npm run sync:github && npm run sync:local"
+  },
+  "dependencies": {
+    "@octokit/rest": "^21.0.2",
+    "@supabase/supabase-js": "^2.45.4",
+    "next": "^15.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "dotenv": "^16.4.5",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.14",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
