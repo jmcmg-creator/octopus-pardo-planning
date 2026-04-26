@@ -67,6 +67,14 @@ npm run sync:all
 À refaire sur chaque ordi pour `sync:local` (le hostname est conservé,
 chaque session est rattachée à sa machine d'origine).
 
+### Pré-remplir les projets (optionnel)
+
+Une fois que `sync:github` a tourné une première fois, tu peux exécuter
+[`supabase/seed.sql`](supabase/seed.sql) (SQL Editor de Supabase) pour
+pré-créer les projets **Octopus**, **Veille presse**, **Éducation**, **Autres**
+et les rattacher automatiquement aux bons repos. **Pense à remplacer l'UUID
+placeholder par ton `SUPABASE_OWNER_USER_ID`** au début du fichier.
+
 ## 4. Lancer le dashboard en local
 
 ```bash
